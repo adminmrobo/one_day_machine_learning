@@ -33,21 +33,26 @@
     {
       "id": "cover",
       "role": "cover",
-      "path": "cover_one_day_ml_am.webp",
+      "path": "",
       "embedded_in": "index.html",
-      "key": "figure.cover2 img.c2img",
+      "key": "figure.gscene[data-img=cover_one_day_ml_am]",
       "size": [
         1600,
-        893
+        900
       ],
       "characters": [
-        "sia"
+        "doc",
+        "asst",
+        "sia",
+        "moa",
+        "fly",
+        "jupanbot"
       ],
-      "robot": null,
+      "robot": "jupanbot-v2",
       "prompt_en": "docs/COVER_one_day_ml_am.md",
       "source_of": null,
-      "status": "partial",
-      "note": "선정: 하품하는 시아와 모아. 지금은 기준 그림 「05_Yawning」(시아만). 모아가 함께 있는 그림을 받으면 교체"
+      "status": "code",
+      "note": "딥러닝 노트와 같은 도감 카드 방식으로 바꿈: 캐릭터 팩 여섯 + 1~4교시 움직이는 도표 카드, 흰 바탕. 글자가 모두 HTML이라 번역판도 그 언어로 나옴. 예전 일러스트 cover_one_day_ml_am.webp는 저장소에 남겨 둠"
     },
     {
       "id": "og",
@@ -66,7 +71,7 @@
       "prompt_en": "",
       "source_of": null,
       "status": "done",
-      "note": "시아 픽셀 그림(E17 졸림·하품) + 머신러닝 도표 배경으로 코드에서 만듦. 딥러닝 판(모아)과 짝"
+      "note": "시아 픽셀 그림(E17 졸림·하품) + 머신러닝 도표 배경으로 코드에서 만듦. 딥러닝 판(모아)과 짝. 번역판은 언어별 그림 og_one_day_ml_am.{en,zh,ja,ru,uz,vi}.jpg를 씀 (그림은 같고 오른쪽 글자만 그 언어)"
     },
     {
       "id": "thumb",
@@ -184,5 +189,5 @@
       "note": "코드로 그린 교시 머리 (움직이는 도감 그림). 따로 그릴 그림 없음"
     }
   ],
-  "updated": "2026-11-13"
+  "updated": "2026-12-04"
 }
